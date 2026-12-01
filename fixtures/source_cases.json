@@ -1,0 +1,10 @@
+[
+  {"title":"Invoice total differs from purchase order", "sourceSystem":"billing", "externalId":"INV-2048", "description":"Invoice lists $1,845 but the approved purchase order lists $1,580. Check line items before payment.", "priority":"high", "category":"billing"},
+  {"title":"Customer cannot access account", "sourceSystem":"crm", "externalId":"CS-1082", "description":"Login fails after a recent profile update; support needs a coordinated investigation.", "priority":"urgent", "category":"access"},
+  {"title":"Contract renewal is waiting on approval", "sourceSystem":"crm", "externalId":"CS-1083", "description":"Sales and legal must confirm the updated renewal terms.", "priority":"normal", "category":"contracts"},
+  {"title":"Duplicate charge reported", "sourceSystem":"billing", "externalId":"INV-2049", "description":"Customer reported two successful charges for the same invoice.", "priority":"urgent", "category":"billing"},
+  {"title":"Correct customer delivery address", "sourceSystem":"crm", "externalId":"CS-1084", "description":"A support representative submitted a corrected address that needs confirmation.", "priority":"low", "category":"operations"},
+  {"title":"Missing receipt in reimbursement batch", "sourceSystem":"billing", "externalId":"INV-2050", "description":"One expense in the nightly export is missing an attached receipt.", "priority":"normal", "category":"reconciliation"},
+  {"title":"API integration error during nightly sync", "sourceSystem":"erp", "externalId":"ERP-731", "description":"The external system returned an invalid customer identifier; inspect logs and retry safely.", "priority":"high", "category":"integration"},
+  {"title":"Verify data retention request", "sourceSystem":"crm", "externalId":"CS-1085", "description":"Operations needs to confirm data export requirements and record approval.", "priority":"high", "category":"compliance"}
+]
